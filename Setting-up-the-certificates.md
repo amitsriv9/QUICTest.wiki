@@ -1,4 +1,4 @@
-On a new Ubuntu system we need to install a package before we proceed
+On a new Ubuntu system we need to install a package before we proceed<br>
 sudo apt-get install libnss3-tools <br> 
 mkdir -p $HOME/.pki/nssdb<br>
 certutil -d $HOME/.pki/nssdb -N<br>
