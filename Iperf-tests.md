@@ -11,7 +11,7 @@ server 1<br>
 server 2<br>
 192.168.10.2  netmask 255.255.255.0<br>
 router<br>
-eth5    192.168.10.2  netmask 255.255.255.0<br>
+eth5    192.168.10.3  netmask 255.255.255.0<br>
 eth6    192.168.30.1  netmask 255.255.255.0<br>
 client<br>
-192.168.30.1  netmask 255.255.255.0
+192.168.30.2  netmask 255.255.255.0
