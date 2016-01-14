@@ -1,0 +1,17 @@
+The iperf tests are used to check network characteristics:
+ifconfig eth5 down    // done to remove the current IP settings on the interface
+
+ifconfig eth5 192.168.99.14 netmask 255.255.255.0 up
+route add default gw 192.168.99.254    // all packets will now we routed to this address
+
+
+
+server 1<br>
+192.168.10.1  netmask 255.255.255.0<br>
+server 2<br>
+192.168.10.2  netmask 255.255.255.0<br>
+router<br>
+eth5    192.168.10.2  netmask 255.255.255.0<br>
+eth6    192.168.30.1  netmask 255.255.255.0<br>
+client<br>
+192.168.30.1  netmask 255.255.255.0
