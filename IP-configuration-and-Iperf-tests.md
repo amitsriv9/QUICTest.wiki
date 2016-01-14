@@ -22,6 +22,7 @@ client<br>
 route add default gw 192.168.30.1<br><br>
 
 
-IPERF3<br>
+<h3>IPERF3<h3><br>
+For more <a href http://openmaniak.com/iperf.php>info</a><br>
 iperf -c 10.1.1.1  // run this on the client the IP is of the server<br>
 iperf -s  run this on the server 
