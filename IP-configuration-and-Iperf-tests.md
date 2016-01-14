@@ -28,6 +28,6 @@ iperf -c 10.1.1.1  // run this on the client the IP is of the server<br>
 iperf -s  //run this on the server 
 
 bi-directional bandwidth measurement<br>
-#iperf -c 10.1.1.1 -d<br>
+iperf -c 10.1.1.1 -d<br>
 TCP Window size<br>
-#iperf -c 10.1.1.1 -w 2000 <br>
+iperf -c 10.1.1.1 -w 2000 <br>
