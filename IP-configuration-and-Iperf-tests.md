@@ -6,6 +6,7 @@ route add default gw 192.168.99.254    // all packets will now we routed to this
 <br>
 
 <br>
+<h3>Settings</h3>
 server 1<br>
 192.168.10.1  netmask 255.255.255.0<br>
 route add default gw 192.168.10.3<br><br>
@@ -19,3 +20,8 @@ eth6    192.168.30.1  netmask 255.255.255.0<br><br>
 client<br>
 192.168.30.2  netmask 255.255.255.0<br>
 route add default gw 192.168.30.1<br><br>
+
+
+IPERF3<br>
+iperf -c 10.1.1.1  // run this on the client the IP is of the server<br>
+iperf -s  run this on the server 
