@@ -8,13 +8,14 @@ route add default gw 192.168.99.254    // all packets will now we routed to this
 <br>
 server 1<br>
 192.168.10.1  netmask 255.255.255.0<br>
-route add default gw 192.168.99.254<br><br>
+route add default gw 192.168.10.3<br><br>
 server 2<br>
 192.168.10.2  netmask 255.255.255.0<br>
-route add default gw 192.168.99.254<br><br>
+route add default gw 192.168.10.3<br><br>
 router<br>
 eth5    192.168.10.3  netmask 255.255.255.0<br>
 route add default gw 192.168.30.1<br>
 eth6    192.168.30.1  netmask 255.255.255.0<br><br>
 client<br>
-192.168.30.2  netmask 255.255.255.0
+192.168.30.2  netmask 255.255.255.0<br>
+route add default gw 192.168.30.1<br><br>
