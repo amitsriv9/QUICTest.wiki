@@ -6,7 +6,7 @@ route add default gw 192.168.99.254    // all packets will now we routed to this
 <br>
 
 <br>
-<h3>Settings</h3>
+<h3>Settings for interfaces </h3>
 server 1<br>
 192.168.10.1  netmask 255.255.255.0<br>
 route add default gw 192.168.10.3<br><br>
@@ -22,6 +22,7 @@ client<br>
 route add default gw 192.168.30.1<br><br>
 
 <h3>Installing and configuring DHCP</h3><br>
+<a href=https://help.ubuntu.com/lts/serverguide/dhcp.html>info</a>
 installing dhcp server<br>
 sudo apt-get install isc-dhcp-server<br>
 minimal sample /etc/dhcp/dhcpd.conf<br>
