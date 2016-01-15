@@ -22,7 +22,7 @@ client<br>
 route add default gw 192.168.30.1<br><br>
 
 <h3>Installing and configuring DHCP</h3><br>
-<a href=https://help.ubuntu.com/lts/serverguide/dhcp.html>info</a>
+<a href=https://help.ubuntu.com/lts/serverguide/dhcp.html>info</a><br>
 installing dhcp server<br>
 sudo apt-get install isc-dhcp-server<br>
 minimal sample /etc/dhcp/dhcpd.conf<br>
