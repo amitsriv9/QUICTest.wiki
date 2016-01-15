@@ -25,6 +25,7 @@ route add default gw 192.168.30.1<br><br>
 <a href=https://help.ubuntu.com/lts/serverguide/dhcp.html>info</a><br>
 installing dhcp server<br>
 sudo apt-get install isc-dhcp-server<br>
+Below is the contemt that we can put in the file<br>
 minimal sample /etc/dhcp/dhcpd.conf<br>
 default-lease-time 600;<br>
 max-lease-time 7200;<br><br>
