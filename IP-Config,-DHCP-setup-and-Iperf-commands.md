@@ -20,8 +20,19 @@ eth6    192.168.30.1  netmask 255.255.255.0<br><br>
 client<br>
 192.168.30.2  netmask 255.255.255.0<br>
 route add default gw 192.168.30.1<br><br>
+<h3>IPERF3</h3><br>
+installing dhcp server<br>
+sudo apt-get install isc-dhcp-server<br>
+# minimal sample /etc/dhcp/dhcpd.conf<br>
+default-lease-time 600;<br>
+max-lease-time 7200;<br><br>
 
-
+subnet 192.168.1.0 netmask 255.255.255.0 {
+ range 192.168.1.150 192.168.1.200;
+ option routers 192.168.1.254;
+ option domain-name-servers 192.168.1.1, 192.168.1.2;
+ option domain-name "mydomain.example";
+}
 <h3>IPERF3</h3><br>
 For more <a href http://openmaniak.com/iperf.php>info</a><br>
 iperf -c 10.1.1.1  // run this on the client the IP is of the server<br>
