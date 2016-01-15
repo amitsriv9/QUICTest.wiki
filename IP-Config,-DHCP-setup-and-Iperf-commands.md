@@ -20,7 +20,7 @@ eth6    192.168.30.1  netmask 255.255.255.0<br><br>
 client<br>
 192.168.30.2  netmask 255.255.255.0<br>
 route add default gw 192.168.30.1<br><br>
-<h3>IPERF3</h3><br>
+<h3>Installing and configuring DHCP</h3><br>
 installing dhcp server<br>
 sudo apt-get install isc-dhcp-server<br>
 # minimal sample /etc/dhcp/dhcpd.conf<br>
