@@ -45,3 +45,24 @@ bi-directional bandwidth measurement<br>
 iperf -c 10.1.1.1 -d<br>
 TCP Window size<br>
 iperf -c 10.1.1.1 -w 2000 <br>
+
+<h3>TCPDump</h3><br>
+tcpdump takes the first 96 bytes from the packet but we want the full packet.
+
+tcpdump -s0 -i eth6 -(n)vv -w month_date_Xmbps_RTT_Loss.cap
+tcpdump -s0 -i eth6 -vv  src 1.1.1.1<br>
+tcpdump -s0 -i eth6 -vv  dst 2.2.2.2<br>
+tcpdump -s0 -i eth6 -vv  port 22<br>
+tcpdump udp and port 22<br>
+
+
+<h3>MiddleBox Netem and tc</h3><br>
+
+Set bottleneck bandwidth 1, 2, 4, 8, 16, 32, 64
+Set latency 25ms, 50ms, 100ms, 150ms, 200ms
+Loss 1% 2% 4%
+
+Initial tests     8 mbps 1 ms 0% for QUIC and TCP alone and together
+Find bytes /sec and packets /sec in both direction
+Try to create a CDF -- 
+
