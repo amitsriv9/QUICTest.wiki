@@ -1,0 +1,1 @@
+ps -ef | grep "tcpdump"| grep root|sudo awk '{print $2}' 
